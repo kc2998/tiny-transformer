@@ -1,0 +1,6 @@
+torch>=2.1
+numpy
+matplotlib
+seaborn
+tokenizers>=0.15
+jupyter
